@@ -1,0 +1,4 @@
+Items - Amount
+Food - $100.0
+Clothes - $500.0
+Bag - $50.0
